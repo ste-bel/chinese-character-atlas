@@ -1,0 +1,5 @@
+# Line endings: LF everywhere, in git and on disk (Stef 2026-12-10); cmd.exe scripts keep CRLF
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+

@@ -1,0 +1,8 @@
+root = true
+
+# Line endings: LF everywhere (Stef 2026-12-10); cmd.exe scripts keep CRLF
+[*]
+end_of_line = lf
+
+[*.{bat,cmd}]
+end_of_line = crlf
