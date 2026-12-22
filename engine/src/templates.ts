@@ -60,7 +60,7 @@ export interface PageContext extends PageMeta {
  */
 export function siteSeal(opts: { size: number; className: string; alt: string }): string {
   const { size, className, alt } = opts;
-  return `<img src="${BASE}/assets/images/logo/fire-horse-seal-64.png" `
+  return `<img src="${BASE}/assets/images/logo/fire-horse-seal-round.png" `
        + `alt="${esc(alt)}" width="${size}" height="${size}" class="${esc(className)}">`;
 }
 
@@ -296,6 +296,7 @@ export function page(title: string, body: string, ctx: PageContext = {}): string
 <html lang="en" id="top">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
 <title>${pageTitle}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="${esc(description)}">
